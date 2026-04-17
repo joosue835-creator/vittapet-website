@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ffffff;
+  --color-secondary: #ff8800;
+  --color-accent: #1a1a1a;
+  --font-sans: "Outfit", sans-serif;
+}
+
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  @apply text-accent antialiased;
+}
+
+/* Slick Carousel Custom Styles */
+.slick-dots li button:before {
+  color: var(--color-secondary) !important;
+  opacity: 0.25 !important;
+}
+.slick-dots li.slick-active button:before {
+  color: var(--color-secondary) !important;
+  opacity: 1 !important;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.btn-primary {
+  @apply bg-secondary text-primary font-bold py-3 px-8 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-secondary/30 active:scale-95 flex items-center justify-center gap-2;
+}
+
+.btn-outline {
+  @apply border-2 border-secondary text-secondary font-bold py-3 px-8 rounded-full transition-all duration-300 hover:bg-secondary hover:text-primary active:scale-95 flex items-center justify-center gap-2;
+}
+
+.btn-white {
+  @apply bg-primary text-secondary font-black py-4 px-10 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl active:scale-95 flex items-center justify-center gap-2 uppercase tracking-tighter;
+}
